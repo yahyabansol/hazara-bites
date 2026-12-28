@@ -41,7 +41,7 @@ function notice(message){
 }
 function render(){
  const q=$('#query').value.toLowerCase().trim()
- const list=items.filter(i=>(!category||i.category===categories[category])&&(!saved||faves.has(i.slug))&&[i.name,i.category,i.description,i.veg?'vegetarian':'',['','mild','medium','hot'][i.heat]].join(' ').toLowerCase().includes(q))
+ const list=items.filter(i=>(!category||i.category===categories[category])&&(!saved||faves.has(i.slug))&&[i.name,i.description,i.veg?'vegetarian':'',['','mild','medium','hot'][i.heat]].join(' ').toLowerCase().includes(q))
  $('#results').textContent=list.length+(list.length===1?' dish':' dishes')
  $('#saved').setAttribute('aria-pressed',saved)
  $('#tabs').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',j===category))
