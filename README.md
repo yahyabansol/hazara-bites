@@ -1,5 +1,13 @@
 # Hazara Bites
 
+## Vercel storefront
+
+The public preview lives in `menu/`. Run `node build-menu.mjs` and then `python3 -m http.server 8080 --directory menu`. The dependency-free build reads sample dishes and area fees from the existing server seed. The tile order for the two generated food illustration sheets is in the build script. Keep catalog.js generated. The mascot and dish images are illustrative.
+
+Saved dishes, delivery area and bag quantities stay in this browser. The preview never places an order or requests payment. Confirm the restaurant details and connect a persistent backend before enabling checkout. Only the menu folder is served by Vercel. The original Hatch client, kitchen tools, actions and migrations below require their native SDK and remain separate.
+
+## Original application
+
 Online ordering app for Hazara Bites, Abbottabad, built by **Bansol**.
 
 ## What it does
@@ -27,3 +35,4 @@ This public repository contains the application source and database migrations. 
 - Zod
 - Drizzle ORM + SQL migrations
 - Bun
+

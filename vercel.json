@@ -1,0 +1,7 @@
+{
+  "framework": null,
+  "installCommand": "node --version",
+  "buildCommand": "node build-menu.mjs",
+  "outputDirectory": "menu",
+  "headers": [{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"no-referrer"}]}]
+}

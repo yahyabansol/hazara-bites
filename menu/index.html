@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff9eb">
+<title>Hazara Bites · Jinnahabad, Abbottabad</title>
+<meta name="description" content="Explore the Hazara Bites sample menu, from charcoal tikka to Kashmiri chai. Save your favourites and plan a meal in Abbottabad.">
+<link rel="icon" href="/bowl.svg">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/catalog.js"></script><script defer src="/menu.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+<a class="logo" href="#"><img src="/bowl.svg" width="46" height="46" alt="">Hazara Bites</a>
+<button id="area"><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Jinnahabad</span><span class="city">, Abbottabad</span>⌄</button>
+<button id="bag" class="solid"><svg viewBox="0 0 24 24"><path d="M4 7h16l1 14H3ZM8 10V6a4 4 0 0 1 8 0v4"/></svg>My bag <b id="count">0</b></button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="pitch"><div class="eyebrow">JINNAHABAD &nbsp; ✷ &nbsp; ABBOTTABAD</div>
+<h1 lang="ur-Latn">Bhook <i>lagi?</i></h1>
+<p>Start with smoky tikka, share a karahi, or keep the whole biryani to yourself.</p>
+<a class="solid" href="#menu">See the menu <span>↓</span></a></div>
+<img src="/mascot.webp" width="1536" height="1024" fetchpriority="high" alt="A winking bowl of biryani gives a thumbs up">
+</div></section>
+<section class="wrap" id="menu">
+<div class="row tools"><h2>Our menu</h2>
+<label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" aria-label="Search the menu" placeholder="Search dishes or ingredients"></label>
+<button id="saved" aria-pressed="false"><span class="heart"></span>Saved</button></div>
+<nav id="tabs" aria-label="Menu categories"></nav>
+<div class="row summary"><span id="results" role="status"></span><span>Sample prices · Orders paused</span></div>
+<div id="grid"></div>
+<noscript>Please turn on JavaScript to browse the menu.</noscript>
+</section></main>
+<footer><div class="wrap row"><strong>Hazara Bites</strong><span>Jinnahabad, Abbottabad</span><a href="#">Back to top ↑</a></div></footer>
+<dialog aria-labelledby="heading"><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close">×</button></div><div id="panel"></div></dialog>
+<button id="float" class="solid" hidden></button>
+<div id="notice" role="status"></div>
+</body></html>
